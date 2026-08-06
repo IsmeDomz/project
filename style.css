@@ -6,11 +6,11 @@
 
 /* ---------- 1. CSS VARIABLES (easy to edit colors) ---------- */
 :root {
-  --bg-dark: #312861fc;
+  --bg-dark: #28292bf9;
   /* Main background */
-  --bg-card: #161928;
+  --bg-card: #0c0c0d57;
   /* Card / panel background */
-  --bg-nav: #10131f;
+  --bg-nav: #22242b;
   /* Navbar background */
   --accent: #a5de21;
   /* Cyan accent (primary) */
