@@ -1,35 +1,29 @@
-/* ============================================================
-   PlayZone – style.css
-   Color Theme:  Dark gaming background + neon accent colors
-   Fonts:        Orbitron (headings) + Nunito (body text)
-   ============================================================ */
 
-/* ---------- 1. CSS VARIABLES (easy to edit colors) ---------- */
 :root {
   --bg-dark: #28292bf9;
-  /* Main background */
+
   --bg-card: #0c0c0d57;
-  /* Card / panel background */
+
   --bg-nav: #22242b;
-  /* Navbar background */
+  
   --accent: #a5de21;
-  /* Cyan accent (primary) */
+ 
   --accent2: #ff4f81;
-  /* Pink accent (secondary) */
+
   --accent3: #ffe600;
-  /* Yellow accent (score) */
+ 
   --text-main: #e8eaf6;
-  /* Main text */
+  
   --text-muted: #7b83a8;
-  /* Subtle/grey text */
+ 
   --border: #1e2340;
-  /* Card borders */
+ 
   --radius: 14px;
-  /* Rounded corners */
+
   --transition: 0.25s ease;
 }
 
-/* ---------- 2. RESET & BASE ---------- */
+
 * {
   margin: 0;
   padding: 0;
@@ -41,12 +35,12 @@ body {
   color: var(--text-main);
   font-family: 'Nunito', sans-serif;
   min-height: 100vh;
-  /* Subtle dot-grid texture in background */
+ 
   background-image: radial-gradient(circle, #1a1f35 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
-/* ---------- 3. NAVIGATION BAR ---------- */
+
 .navbar {
   background-color: var(--bg-nav);
   border-bottom: 2px solid var(--accent);
@@ -86,8 +80,7 @@ body {
   color: var(--accent);
 }
 
-/* ---------- 4. PAGE VISIBILITY ---------- */
-/* All pages are hidden by default; JS adds "active" to show one */
+
 .page {
   display: none;
   padding: 40px 20px 80px;
@@ -112,7 +105,7 @@ body {
   }
 }
 
-/* ---------- 5. HERO SECTION (Home) ---------- */
+
 .hero {
   text-align: center;
   padding: 70px 20px 50px;
@@ -137,7 +130,7 @@ body {
   margin-bottom: 32px;
 }
 
-/* ---------- 6. BUTTONS ---------- */
+
 .btn-primary {
   background: var(--accent);
   color: var(--bg-dark);
@@ -198,7 +191,7 @@ body {
   border-color: var(--accent);
 }
 
-/* ---------- 7. SECTION TITLE & PAGE HEADER ---------- */
+
 .section-title {
   font-family: 'Orbitron', sans-serif;
   font-size: 1.5rem;
@@ -226,7 +219,7 @@ body {
   color: var(--accent);
 }
 
-/* ---------- 8. GAME CARDS ---------- */
+
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -278,7 +271,7 @@ body {
   font-weight: 700;
 }
 
-/* ---------- 9. GAME PAGE LAYOUT ---------- */
+
 .game-page .game-area {
   display: flex;
   flex-direction: column;
@@ -294,7 +287,7 @@ body {
   text-align: center;
 }
 
-/* ---------- 10. SCOREBOARD ---------- */
+
 .scoreboard {
   display: flex;
   gap: 16px;
@@ -331,7 +324,7 @@ body {
   color: var(--accent3);
 }
 
-/* ---------- 11. TIC TAC TOE ---------- */
+
 .ttt-board {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -373,7 +366,7 @@ body {
   border-color: var(--accent);
 }
 
-/* ---------- 12. SNAKE ---------- */
+
 #snake-canvas {
   border: 3px solid var(--accent);
   border-radius: 10px;
@@ -382,7 +375,7 @@ body {
   max-width: 100%;
 }
 
-/* Overlay shown before game starts and on game over */
+
 .snake-overlay {
   position: absolute;
   top: 0;
@@ -412,18 +405,17 @@ body {
   line-height: 1.6;
 }
 
-/* Wrapper so overlay is positioned inside canvas */
+
 #snake .game-area {
   position: relative;
 }
 
-/* The canvas container needs position:relative for overlay */
 #snake-canvas-wrap {
   position: relative;
   display: inline-block;
 }
 
-/* D-Pad for mobile */
+
 .dpad {
   display: flex;
   flex-direction: column;
@@ -457,7 +449,6 @@ body {
   opacity: 0.3;
 }
 
-/* ---------- 13. ROCK PAPER SCISSORS ---------- */
 .rps-display {
   display: flex;
   align-items: center;
@@ -558,7 +549,7 @@ body {
   color: var(--accent3);
 }
 
-/* ---------- 14. FOOTER ---------- */
+
 .footer {
   background: var(--bg-nav);
   border-top: 1px solid var(--border);
@@ -568,7 +559,7 @@ body {
   font-size: 0.85rem;
 }
 
-/* ---------- 15. RESPONSIVE / MOBILE ---------- */
+
 @media (max-width: 600px) {
   .navbar {
     padding: 0 16px;

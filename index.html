@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PlayZone – Mini Games</title>
   <link rel="stylesheet" href="style.css" />
-  <!-- Google Font: Orbitron (headings) + Nunito (body) -->
+
   <link href="<link rel=" preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -16,7 +16,7 @@
 
 <body>
 
-  <!-- ========== NAVIGATION BAR ========== -->
+
   <nav class="navbar">
     <div class="nav-logo">🎮 Playzone</div>
     <ul class="nav-links">
@@ -25,7 +25,7 @@
     </ul>
   </nav>
 
-  <!-- ========== HOME PAGE ========== -->
+
   <section id="home" class="page active">
     <div class="hero">
       <h1 class="hero-title">Welcome to <span class="accent">PlayZone</span></h1>
@@ -33,7 +33,7 @@
       <button class="btn-primary" onclick="showPage('games-list')">Browse Games ▶</button>
     </div>
 
-    <!-- Game Cards -->
+  
     <div class="cards-section">
       <h2 class="section-title">Pick a Game</h2>
       <div class="cards-grid">
@@ -63,7 +63,7 @@
     </div>
   </section>
 
-  <!-- ========== GAMES LIST PAGE ========== -->
+
   <section id="games-list" class="page">
     <div class="page-header">
       <h2>All Games</h2>
@@ -91,7 +91,7 @@
     </div>
   </section>
 
-  <!-- ========== TIC TAC TOE GAME ========== -->
+
   <section id="tictactoe" class="page game-page">
     <div class="page-header">
       <h2>❌⭕ Tic Tac Toe</h2>
@@ -101,11 +101,11 @@
     <div class="game-area">
       <p id="ttt-status" class="game-status">Player X's turn</p>
       <div id="ttt-board" class="ttt-board">
-        <!-- 9 cells are created by JavaScript -->
+
       </div>
       <button class="btn-primary" onclick="resetTTT()">🔄 Restart</button>
 
-      <!-- Scoreboard -->
+
       <div class="scoreboard">
         <div class="score-box"><span class="score-label">X Wins</span><span id="ttt-x-score" class="score-num">0</span>
         </div>
@@ -117,7 +117,7 @@
     </div>
   </section>
 
-  <!-- ========== SNAKE GAME ========== -->
+
   <section id="snake" class="page game-page">
     <div class="page-header">
       <h2>🐍 Snake</h2>
@@ -140,8 +140,7 @@
         <button class="btn-primary" onclick="startSnake()">▶ Start Game</button>
       </div>
 
-      <!-- Mobile D-pad controls -->
-      <div class="dpad">
+      <!-- Mobile D-pad controls -->      <div class="dpad">
         <button class="dpad-btn" onclick="snakeDir('UP')">▲</button>
         <div class="dpad-row">
           <button class="dpad-btn" onclick="snakeDir('LEFT')">◀</button>
@@ -153,7 +152,7 @@
     </div>
   </section>
 
-  <!-- ========== ROCK PAPER SCISSORS GAME ========== -->
+
   <section id="rps" class="page game-page">
     <div class="page-header">
       <h2>✊ Rock Paper Scissors</h2>
@@ -161,7 +160,7 @@
     </div>
 
     <div class="game-area">
-      <!-- Scoreboard -->
+ 
       <div class="scoreboard">
         <div class="score-box"><span class="score-label">You</span><span id="rps-player-score"
             class="score-num">0</span></div>
@@ -171,7 +170,7 @@
             class="score-num">0</span></div>
       </div>
 
-      <!-- Display area -->
+  
       <div class="rps-display">
         <div class="rps-side">
           <p class="rps-label">You</p>
@@ -186,7 +185,7 @@
 
       <p id="rps-result" class="game-status">Choose your move!</p>
 
-      <!-- Buttons -->
+    
       <div class="rps-buttons">
         <button class="rps-btn" onclick="playRPS('rock')">✊<br><small>Rock</small></button>
         <button class="rps-btn" onclick="playRPS('paper')">✋<br><small>Paper</small></button>
@@ -197,7 +196,7 @@
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
+
 
 
   <script src="script.js"></script>
